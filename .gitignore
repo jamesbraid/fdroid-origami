@@ -8,6 +8,11 @@
 keystore*
 .ssh/
 tmp/
-# fdroid update's working files
+# fdroid update's working files. The repository is built from the releases on each run, so no APK or
+# index belongs here.
 unsigned/
 logs/
+repo/
+archive/
+srclibs/
+*.apk
