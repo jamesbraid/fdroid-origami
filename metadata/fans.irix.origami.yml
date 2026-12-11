@@ -1,6 +1,6 @@
 Categories:
   - System
-License: BSD-3-Clause
+License: BSD-3-Clause AND GPL-2.0-only
 AuthorName: James Braid
 WebSite: https://github.com/jamesbraid/origami
 SourceCode: https://github.com/jamesbraid/origami
@@ -23,4 +23,4 @@ Description: |-
   ARM processor.
 
   Origami does not include IRIX or SGI firmware. The app's source is BSD-3-Clause; the
-  bundled QEMU keeps its own GPL licence.
+  bundled QEMU is GPL-2.0-only.
