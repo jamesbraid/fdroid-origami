@@ -1,0 +1,13 @@
+# The index signing key never belongs here; the release workflow decodes it for one run.
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keystore*
+.ssh/
+tmp/
+# fdroid update's working files
+unsigned/
+logs/
